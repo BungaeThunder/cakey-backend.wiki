@@ -1,1 +1,1 @@
-### [브랜치 전략](https://github.com/BungaeThunder/cakey-backend/wiki/Branch-%EC%A0%84%EB%9E%B5)
+### [Branch 전략](https://github.com/BungaeThunder/cakey-backend/wiki/Branch-%EC%A0%84%EB%9E%B5)
