@@ -7,7 +7,8 @@
 - 브랜치 나오는 곳: dev
 - 브랜치 들어가는 곳: dev
 - 브랜치 이름 규칙: feature/{#issue}
-  - BE랑 FE 구분을 위해 prefix 추가하는 건 어떨지 의논 필요
+  - BE랑 FE 구분을 위해 prefix 추가하는 건 어떨지 의논 필요.
+    <del>둘이 배포가 어떻게 될지 아직 모르겠는데 repo가 submodule같은 걸로 엮이게 되면 구분하는게 좋긴 함. 상관없으면 통일.</del>
   - feature/1
   - feature/be-1 와 feature/fe-1
   - feature/cakey-backend-1 와 feature/cakey-frontend-1
