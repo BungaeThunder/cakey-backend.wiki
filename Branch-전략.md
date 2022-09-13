@@ -18,3 +18,4 @@
 - 브랜치 나오는 곳: dev
 - 브랜치 들어가는 곳: dev, main
 - 브랜치 이름 규칙: release/rb-YYYYMMDD(배포일)
+
